@@ -21,6 +21,7 @@ A 3-minute shift at the beach bar. Keep it alive:
 |---|---|---|
 | Move | Arrow keys / WASD | Drag to move |
 | Pick up / install / dump / fill / deliver | SPACE | 🤲 ACTION button |
+| Pause | P | Pause button |
 | Mute | M | 🔊 button |
 
 Set an item down in open sand with the same button if you need your hands free — nothing soft-locks.
