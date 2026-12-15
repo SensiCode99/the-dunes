@@ -1,3 +1,7 @@
+![The Dunes](assets/banner.svg)
+
+**▶ [Play free](https://games.sensicode99.com/the-dunes/)** · 📱 Mobile ready · [All SensiCode99 games](https://games.sensicode99.com)
+
 # The Dunes 🍺
 
 **Barback or bust.** You're the barback at an illegal bar hidden in the beach dunes — no sign, cash only. Your whole job: haul kegs, swap the giant trash cans, and run ice. That's it. That's the job.
