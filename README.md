@@ -33,3 +33,7 @@ Set an item down in open sand with the same button if you need your hands free â
 ## About
 
 Part of **The Hospitality Series** by [SensiCode99](https://sensicode99.com) â€” mini-games about the service-industry grind. Single-file HTML/CSS/JS with a generative WebAudio soundtrack (92 BPM beach-work groove, a different one from every other game in the series). Scores post to the shared [leaderboards](https://games.sensicode99.com/leaderboards.html).
+
+## License
+
+MIT. Copyright (c) 2026 SensiCode99.
